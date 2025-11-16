@@ -1,0 +1,2 @@
+12,samaira,sam@gmail.com,BA (H)Economics,90.0
+10,kanak,kanak@gmail.com,Bsc computer science,89.0
